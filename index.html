@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | CEYVANA PREMIUM CEYLON SPICES</title>
+  <meta name="description" content="Premium Ceylon spice product details. Export quality with multiple variants.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">CEYVANA</div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="location.href='products.html'">🔍</button>
+        <button class="icon-btn" onclick="location.href='cart.html'">
+          🛒
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+      <button class="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Shop</a>
+      <a href="about.html" class="nav-link">Our Story</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="cart.html" class="nav-link">Cart</a>
+    </div>
+  </header>
+
+  <section style="padding-top: 120px; padding-bottom: 4rem;">
+    <div class="container">
+      <div class="product-detail">
+        <div class="product-gallery">
+          <div class="main-image">
+            <img id="mainImage" src="" alt="Product">
+          </div>
+          <div class="thumbnails" id="thumbnails"></div>
+        </div>
+        
+        <div class="product-meta">
+          <div class="product-category" id="productCategory">Category</div>
+          <h1 id="productTitle">Product Name</h1>
+          <div class="product-rating">
+            <span class="stars" id="productStars">★★★★★</span>
+            <span class="rating-count" id="productReviews">(0 reviews)</span>
+          </div>
+          <div class="product-price" id="productPrice">$0.00</div>
+          <p class="description" id="productDesc">Description</p>
+          
+          <div class="meta-row glass">
+            <div class="meta-item">
+              <div class="label">Origin</div>
+              <div class="value">Sri Lanka</div>
+            </div>
+            <div class="meta-item">
+              <div class="label">Grade</div>
+              <div class="value">Export</div>
+            </div>
+            <div class="meta-item">
+              <div class="label">Stock</div>
+              <div class="value">Available</div>
+            </div>
+          </div>
+          
+          <div class="variants">
+            <button class="variant-btn active" data-size="25g">25g</button>
+            <button class="variant-btn" data-size="50g">50g</button>
+            <button class="variant-btn" data-size="100g">100g</button>
+            <button class="variant-btn" data-size="250g">250g</button>
+            <button class="variant-btn" data-size="500g">500g</button>
+            <button class="variant-btn" data-size="1kg">1kg</button>
+          </div>
+          
+          <div class="quantity-selector">
+            <button class="qty-btn" id="qtyMinus">-</button>
+            <input type="text" class="qty-input" id="qtyInput" value="1" readonly>
+            <button class="qty-btn" id="qtyPlus">+</button>
+          </div>
+          
+          <button class="add-to-cart" id="addToCartBtn" style="width: auto; padding: 1rem 3rem;">
+            <span>🛒</span> Add to Cart
+          </button>
+          
+          <div class="detail-tabs">
+            <div class="tab-buttons">
+              <button class="tab-btn active" data-tab="origin">Origin</button>
+              <button class="tab-btn" data-tab="nutrition">Nutrition</button>
+              <button class="tab-btn" data-tab="uses">Uses</button>
+              <button class="tab-btn" data-tab="storage">Storage</button>
+            </div>
+            <div class="tab-content active" id="tab-origin"></div>
+            <div class="tab-content" id="tab-nutrition"></div>
+            <div class="tab-content" id="tab-uses"></div>
+            <div class="tab-content" id="tab-storage"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="recently-viewed">
+        <h3>Recently Viewed</h3>
+        <div class="recent-grid" id="recentlyViewed"></div>
+      </div>
+      
+      <div style="margin-top: 4rem;">
+        <div class="section-header">
+          <span class="section-label">You May Also Like</span>
+          <h2 class="section-title">Related Products</h2>
+        </div>
+        <div class="products-grid" id="relatedProducts"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+          <p>Authentic Ceylon spices from the heart of Sri Lanka.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>WhatsApp: +94 74 325 5339</li>
+            <li>Email: cheyvanainfo@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CEYVANA PREMIUM CEYLON SPICES. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/94743255339?text=Hello%20Ceyvana%20Premium%20Ceylon%20Spices.%20I%20would%20like%20to%20inquire%20about%20your%20products." class="whatsapp-float" target="_blank">💬</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | CEYVANA PREMIUM CEYLON SPICES</title>
+  <meta name="description" content="Premium Ceylon spice product details. Export quality with multiple variants.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">CEYVANA</div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="location.href='products.html'">🔍</button>
+        <button class="icon-btn" onclick="location.href='cart.html'">
+          🛒
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+      <button class="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Shop</a>
+      <a href="about.html" class="nav-link">Our Story</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="cart.html" class="nav-link">Cart</a>
+    </div>
+  </header>
+
+  <section style="padding-top: 120px; padding-bottom: 4rem;">
+    <div class="container">
+      <div class="product-detail">
+        <div class="product-gallery">
+          <div class="main-image">
+            <img id="mainImage" src="" alt="Product">
+          </div>
+          <div class="thumbnails" id="thumbnails"></div>
+        </div>
+        
+        <div class="product-meta">
+          <div class="product-category" id="productCategory">Category</div>
+          <h1 id="productTitle">Product Name</h1>
+          <div class="product-rating">
+            <span class="stars" id="productStars">★★★★★</span>
+            <span class="rating-count" id="productReviews">(0 reviews)</span>
+          </div>
+          <div class="product-price" id="productPrice">$0.00</div>
+          <p class="description" id="productDesc">Description</p>
+          
+          <div class="meta-row glass">
+            <div class="meta-item">
+              <div class="label">Origin</div>
+              <div class="value">Sri Lanka</div>
+            </div>
+            <div class="meta-item">
+              <div class="label">Grade</div>
+              <div class="value">Export</div>
+            </div>
+            <div class="meta-item">
+              <div class="label">Stock</div>
+              <div class="value">Available</div>
+            </div>
+          </div>
+          
+          <div class="variants">
+            <button class="variant-btn active" data-size="25g">25g</button>
+            <button class="variant-btn" data-size="50g">50g</button>
+            <button class="variant-btn" data-size="100g">100g</button>
+            <button class="variant-btn" data-size="250g">250g</button>
+            <button class="variant-btn" data-size="500g">500g</button>
+            <button class="variant-btn" data-size="1kg">1kg</button>
+          </div>
+          
+          <div class="quantity-selector">
+            <button class="qty-btn" id="qtyMinus">-</button>
+            <input type="text" class="qty-input" id="qtyInput" value="1" readonly>
+            <button class="qty-btn" id="qtyPlus">+</button>
+          </div>
+          
+          <button class="add-to-cart" id="addToCartBtn" style="width: auto; padding: 1rem 3rem;">
+            <span>🛒</span> Add to Cart
+          </button>
+          
+          <div class="detail-tabs">
+            <div class="tab-buttons">
+              <button class="tab-btn active" data-tab="origin">Origin</button>
+              <button class="tab-btn" data-tab="nutrition">Nutrition</button>
+              <button class="tab-btn" data-tab="uses">Uses</button>
+              <button class="tab-btn" data-tab="storage">Storage</button>
+            </div>
+            <div class="tab-content active" id="tab-origin"></div>
+            <div class="tab-content" id="tab-nutrition"></div>
+            <div class="tab-content" id="tab-uses"></div>
+            <div class="tab-content" id="tab-storage"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="recently-viewed">
+        <h3>Recently Viewed</h3>
+        <div class="recent-grid" id="recentlyViewed"></div>
+      </div>
+      
+      <div style="margin-top: 4rem;">
+        <div class="section-header">
+          <span class="section-label">You May Also Like</span>
+          <h2 class="section-title">Related Products</h2>
+        </div>
+        <div class="products-grid" id="relatedProducts"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+          <p>Authentic Ceylon spices from the heart of Sri Lanka.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>WhatsApp: +94 74 325 5339</li>
+            <li>Email: cheyvanainfo@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CEYVANA PREMIUM CEYLON SPICES. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/94743255339?text=Hello%20Ceyvana%20Premium%20Ceylon%20Spices.%20I%20would%20like%20to%20inquire%20about%20your%20products." class="whatsapp-float" target="_blank">💬</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | CEYVANA PREMIUM CEYLON SPICES</title>
+  <meta name="description" content="Learn about CEYVANA's mission to preserve Sri Lanka's spice heritage while delivering world-class quality to global markets.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">CEYVANA</div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="location.href='products.html'">🔍</button>
+        <button class="icon-btn" onclick="location.href='cart.html'">
+          🛒
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+      <button class="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Shop</a>
+      <a href="about.html" class="nav-link">Our Story</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="cart.html" class="nav-link">Cart</a>
+    </div>
+  </header>
+
+  <section style="padding-top: 120px; padding-bottom: 4rem;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">About Us</span>
+        <h1 class="section-title">Our Story</h1>
+        <p class="section-subtitle">Dedicated to preserving Sri Lanka's spice heritage while delivering world-class quality to global markets.</p>
+      </div>
+      
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-bottom: 4rem;" class="reveal">
+        <div>
+          <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=800&q=80" alt="Ceyvana Facility" style="width: 100%; border-radius: 20px; border: 1px solid var(--color-glass-border);">
+        </div>
+        <div>
+          <h2 style="margin-bottom: 1.5rem;">The CEYVANA Promise</h2>
+          <p style="margin-bottom: 1.5rem;">Founded in the heart of Sri Lanka's spice country, CEYVANA PREMIUM CEYLON SPICES represents the culmination of generations of spice expertise. We bridge ancient traditions with modern export standards.</p>
+          <p style="margin-bottom: 1.5rem;">Our direct relationships with farming communities across Sri Lanka ensure fair prices for growers and unparalleled freshness for our customers. Every batch is traceable from farm to package.</p>
+          <p>We believe that the world's finest cuisines deserve the world's finest spices. That's why we never compromise on quality, authenticity, or sustainability.</p>
+        </div>
+      </div>
+      
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 4rem;" class="reveal">
+        <div class="glass" style="padding: 2.5rem; border-radius: 16px; text-align: center;">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">👁</div>
+          <h3 style="margin-bottom: 1rem; color: var(--color-gold);">Vision</h3>
+          <p>To be the world's most trusted source for authentic Ceylon spices, recognized for uncompromising quality and ethical practices.</p>
+        </div>
+        <div class="glass" style="padding: 2.5rem; border-radius: 16px; text-align: center;">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">🎯</div>
+          <h3 style="margin-bottom: 1rem; color: var(--color-gold);">Mission</h3>
+          <p>To preserve and promote Sri Lanka's spice heritage while delivering exceptional products that exceed international standards.</p>
+        </div>
+        <div class="glass" style="padding: 2.5rem; border-radius: 16px; text-align: center;">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">💎</div>
+          <h3 style="margin-bottom: 1rem; color: var(--color-gold);">Values</h3>
+          <p>Authenticity, Quality, Sustainability, Community, and Excellence in every spice we export.</p>
+        </div>
+      </div>
+      
+      <div class="section-header reveal">
+        <span class="section-label">Our Team</span>
+        <h2 class="section-title">Meet the Experts</h2>
+      </div>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;" class="reveal">
+        <div class="glass" style="padding: 2rem; border-radius: 16px; text-align: center;">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80" alt="CEO" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 1rem; border: 2px solid var(--color-gold);">
+          <h3 style="font-size: 1.2rem;">Rajith Fernando</h3>
+          <p style="color: var(--color-gold); font-size: 0.9rem; margin-bottom: 0.5rem;">Founder & CEO</p>
+          <p style="font-size: 0.9rem;">Third-generation spice trader with 25 years of export experience.</p>
+        </div>
+        <div class="glass" style="padding: 2rem; border-radius: 16px; text-align: center;">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Quality Director" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 1rem; border: 2px solid var(--color-gold);">
+          <h3 style="font-size: 1.2rem;">Dr. Amara Silva</h3>
+          <p style="color: var(--color-gold); font-size: 0.9rem; margin-bottom: 0.5rem;">Quality Director</p>
+          <p style="font-size: 0.9rem;">Food scientist ensuring every batch meets international standards.</p>
+        </div>
+        <div class="glass" style="padding: 2rem; border-radius: 16px; text-align: center;">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80" alt="Export Manager" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 1rem; border: 2px solid var(--color-gold);">
+          <h3 style="font-size: 1.2rem;">Kamal Perera</h3>
+          <p style="color: var(--color-gold); font-size: 0.9rem; margin-bottom: 0.5rem;">Export Manager</p>
+          <p style="font-size: 0.9rem;">Logistics expert managing global supply chain operations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+          <p>Authentic Ceylon spices from the heart of Sri Lanka.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>WhatsApp: +94 74 325 5339</li>
+            <li>Email: cheyvanainfo@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CEYVANA PREMIUM CEYLON SPICES. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/94743255339?text=Hello%20Ceyvana%20Premium%20Ceylon%20Spices.%20I%20would%20like%20to%20inquire%20about%20your%20products." class="whatsapp-float" target="_blank">💬</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | CEYVANA PREMIUM CEYLON SPICES</title>
+  <meta name="description" content="Contact CEYVANA for wholesale inquiries, export orders, and customer support. WhatsApp, phone, and email available.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">CEYVANA</div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="location.href='products.html'">🔍</button>
+        <button class="icon-btn" onclick="location.href='cart.html'">
+          🛒
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+      <button class="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Shop</a>
+      <a href="about.html" class="nav-link">Our Story</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="cart.html" class="nav-link">Cart</a>
+    </div>
+  </header>
+
+  <section style="padding-top: 120px; padding-bottom: 4rem;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Get in Touch</span>
+        <h1 class="section-title">Contact Us</h1>
+        <p class="section-subtitle">We'd love to hear from you. Reach out for orders, inquiries, or partnership opportunities.</p>
+      </div>
+      
+      <div class="contact-info-grid reveal">
+        <div class="contact-info-card glass">
+          <div class="contact-icon">💬</div>
+          <h3>WhatsApp</h3>
+          <a href="https://wa.me/94743255339">+94 74 325 5339</a>
+          <p style="margin-top: 0.5rem;">Instant replies for orders</p>
+        </div>
+        <div class="contact-info-card glass">
+          <div class="contact-icon">📞</div>
+          <h3>Customer Support</h3>
+          <a href="tel:+94712220905">+94 71 222 0905</a>
+          <p style="margin-top: 0.5rem;">Mon-Fri, 9AM-6PM LKT</p>
+        </div>
+        <div class="contact-info-card glass">
+          <div class="contact-icon">✉</div>
+          <h3>Email</h3>
+          <a href="mailto:cheyvanainfo@gmail.com">cheyvanainfo@gmail.com</a>
+          <p style="margin-top: 0.5rem;">Bulk & export inquiries</p>
+        </div>
+        <div class="contact-info-card glass">
+          <div class="contact-icon">📍</div>
+          <h3>Location</h3>
+          <p>Sri Lanka</p>
+          <p style="margin-top: 0.5rem;">Export facility</p>
+        </div>
+      </div>
+      
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 3rem;" class="reveal">
+        <div class="glass" style="padding: 2.5rem; border-radius: 20px;">
+          <h2 style="margin-bottom: 2rem;">Send a Message</h2>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" required placeholder="John">
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" required placeholder="Doe">
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" required placeholder="john@example.com">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Phone</label>
+                <input type="tel" placeholder="+1 234 567 890">
+              </div>
+              <div class="form-group">
+                <label>Country</label>
+                <input type="text" placeholder="United States">
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea required placeholder="Tell us about your inquiry..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+          </form>
+        </div>
+        
+        <div>
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4047240.233726352!2d78.46106515!3d7.5553352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2593cf65a1e9d%3A0xe13da4b7e137f3c8!2sSri%20Lanka!5e0!3m2!1sen!2s!4v1704067200000!5m2!1sen!2s" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+          <div class="glass" style="padding: 1.5rem; border-radius: 12px; margin-top: 1rem;">
+            <h4 style="color: var(--color-gold); margin-bottom: 0.5rem;">Business Hours</h4>
+            <p style="font-size: 0.9rem;">Monday - Friday: 9:00 AM - 6:00 PM LKT</p>
+            <p style="font-size: 0.9rem;">Saturday: 9:00 AM - 1:00 PM LKT</p>
+            <p style="font-size: 0.9rem;">Sunday: Closed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+          <p>Authentic Ceylon spices from the heart of Sri Lanka.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>WhatsApp: +94 74 325 5339</li>
+            <li>Email: cheyvanainfo@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CEYVANA PREMIUM CEYLON SPICES. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/94743255339?text=Hello%20Ceyvana%20Premium%20Ceylon%20Spices.%20I%20would%20like%20to%20inquire%20about%20your%20products." class="whatsapp-float" target="_blank">💬</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | CEYVANA PREMIUM CEYLON SPICES</title>
+  <meta name="description" content="Read about Sri Lankan spice history, health benefits, recipes, cooking tips, and export news from CEYVANA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">CEYVANA</div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="location.href='products.html'">🔍</button>
+        <button class="icon-btn" onclick="location.href='cart.html'">
+          🛒
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+      <button class="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Shop</a>
+      <a href="about.html" class="nav-link">Our Story</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="cart.html" class="nav-link">Cart</a>
+    </div>
+  </header>
+
+  <section style="padding-top: 120px; padding-bottom: 4rem;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Spice Stories</span>
+        <h1 class="section-title">Our Blog</h1>
+        <p class="section-subtitle">Discover the rich world of Ceylon spices through history, health, recipes, and industry insights.</p>
+      </div>
+      
+      <div class="filters reveal" style="margin-bottom: 2rem;">
+        <div class="filter-group">
+          <label class="filter-label">Category</label>
+          <select class="filter-select" id="blogCategory">
+            <option value="all">All Categories</option>
+            <option value="history">Spice History</option>
+            <option value="health">Health Benefits</option>
+            <option value="recipes">Recipes</option>
+            <option value="tips">Cooking Tips</option>
+            <option value="news">Export News</option>
+          </select>
+        </div>
+      </div>
+      
+      <div class="blog-grid reveal">
+        <article class="blog-card glass" data-category="history">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=600&q=80" alt="Spice History" loading="lazy">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span>History</span>
+              <span>Jan 20, 2026</span>
+            </div>
+            <h3 class="blog-title">The Ancient Spice Routes of Ceylon</h3>
+            <p class="blog-excerpt">For over 2,000 years, Sri Lanka has been the epicenter of the global spice trade. Discover how Arab, Portuguese, Dutch, and British traders shaped the island's spice legacy.</p>
+            <a href="#" class="btn btn-outline btn-sm" style="margin-top: 1rem;">Read More</a>
+          </div>
+        </article>
+        
+        <article class="blog-card glass" data-category="health">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=600&q=80" alt="Health Benefits" loading="lazy">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span>Health</span>
+              <span>Jan 18, 2026</span>
+            </div>
+            <h3 class="blog-title">Why Ceylon Cinnamon is the World's Healthiest</h3>
+            <p class="blog-excerpt">Unlike cassia cinnamon, Ceylon cinnamon contains minimal coumarin, making it the safest choice for daily consumption. Learn about its powerful health benefits.</p>
+            <a href="#" class="btn btn-outline btn-sm" style="margin-top: 1rem;">Read More</a>
+          </div>
+        </article>
+        
+        <article class="blog-card glass" data-category="recipes">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Recipes" loading="lazy">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span>Recipes</span>
+              <span>Jan 15, 2026</span>
+            </div>
+            <h3 class="blog-title">Authentic Sri Lankan Chicken Curry</h3>
+            <p class="blog-excerpt">Master the art of Sri Lankan chicken curry with our step-by-step guide using traditional Ceylon spices. A recipe passed down through generations.</p>
+            <a href="#" class="btn btn-outline btn-sm" style="margin-top: 1rem;">Read More</a>
+          </div>
+        </article>
+        
+        <article class="blog-card glass" data-category="tips">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600&q=80" alt="Cooking Tips" loading="lazy">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span>Tips</span>
+              <span>Jan 12, 2026</span>
+            </div>
+            <h3 class="blog-title">How to Store Spices for Maximum Freshness</h3>
+            <p class="blog-excerpt">Proper storage can extend your spices' potency by years. Discover the best containers, locations, and techniques for preserving flavor.</p>
+            <a href="#" class="btn btn-outline btn-sm" style="margin-top: 1rem;">Read More</a>
+          </div>
+        </article>
+        
+        <article class="blog-card glass" data-category="news">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1599909533681-683f9c833b2b?w=600&q=80" alt="Export News" loading="lazy">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span>News</span>
+              <span>Jan 10, 2026</span>
+            </div>
+            <h3 class="blog-title">CEYVANA Expands to European Markets</h3>
+            <p class="blog-excerpt">We are proud to announce our expansion into Germany, France, and the Netherlands, bringing authentic Ceylon spices to European kitchens.</p>
+            <a href="#" class="btn btn-outline btn-sm" style="margin-top: 1rem;">Read More</a>
+          </div>
+        </article>
+        
+        <article class="blog-card glass" data-category="health">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1626202378370-1b8b1b8b1b8b?w=600&q=80" alt="Turmeric Benefits" loading="lazy">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span>Health</span>
+              <span>Jan 8, 2026</span>
+            </div>
+            <h3 class="blog-title">Turmeric: The Golden Spice of Life</h3>
+            <p class="blog-excerpt">Explore the science behind curcumin, the active compound in Ceylon turmeric, and its powerful anti-inflammatory properties.</p>
+            <a href="#" class="btn btn-outline btn-sm" style="margin-top: 1rem;">Read More</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+          <p>Authentic Ceylon spices from the heart of Sri Lanka.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>WhatsApp: +94 74 325 5339</li>
+            <li>Email: cheyvanainfo@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CEYVANA PREMIUM CEYLON SPICES. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/94743255339?text=Hello%20Ceyvana%20Premium%20Ceylon%20Spices.%20I%20would%20like%20to%20inquire%20about%20your%20products." class="whatsapp-float" target="_blank">💬</a>
+
+  <script src="js/script.js"></script>
+  <script>
+    document.getElementById('blogCategory').addEventListener('change', function() {
+      const category = this.value;
+      document.querySelectorAll('.blog-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | CEYVANA PREMIUM CEYLON SPICES</title>
+  <meta name="description" content="Review your Ceylon spice selections. Premium spices with worldwide shipping.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">CEYVANA</div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="location.href='products.html'">🔍</button>
+        <button class="icon-btn" onclick="location.href='cart.html'">
+          🛒
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+      <button class="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Shop</a>
+      <a href="about.html" class="nav-link">Our Story</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="cart.html" class="nav-link">Cart</a>
+    </div>
+  </header>
+
+  <section style="padding-top: 120px; padding-bottom: 4rem;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Your Selection</span>
+        <h1 class="section-title">Shopping Cart</h1>
+        <p class="section-subtitle">Review your premium Ceylon spices before checkout.</p>
+      </div>
+      
+      <div class="cart-container reveal">
+        <div>
+          <div id="cartItems"></div>
+          
+          <div class="empty-cart" id="emptyCart" style="display: none;">
+            <span style="font-size: 4rem; display: block; margin-bottom: 1rem;">🛒</span>
+            <h3 style="margin-bottom: 1rem; color: var(--color-ivory);">Your cart is empty</h3>
+            <p style="margin-bottom: 2rem;">Discover our premium Ceylon spices and add your favorites.</p>
+            <a href="products.html" class="btn btn-primary">Continue Shopping</a>
+          </div>
+          
+          <div style="margin-top: 2rem;">
+            <a href="products.html" class="btn btn-outline btn-sm">← Continue Shopping</a>
+          </div>
+        </div>
+        
+        <div class="cart-summary glass">
+          <h3 style="margin-bottom: 1.5rem; color: var(--color-gold);">Order Summary</h3>
+          
+          <div class="coupon-input">
+            <input type="text" id="couponInput" placeholder="Enter coupon code">
+            <button class="btn btn-outline btn-sm" id="applyCoupon">Apply</button>
+          </div>
+          
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="summarySubtotal">$0.00</span>
+          </div>
+          <div class="summary-row">
+            <span>Shipping</span>
+            <span id="summaryShipping">Calculated at checkout</span>
+          </div>
+          <div class="summary-row">
+            <span>Tax</span>
+            <span id="summaryTax">Calculated at checkout</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total</span>
+            <span id="summaryTotal">$0.00</span>
+          </div>
+          
+          <button class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;" onclick="location.href='checkout.html'">
+            Proceed to Checkout
+          </button>
+          
+          <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--color-text-muted); text-align: center;">
+            Free shipping on orders over $50
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+          <p>Authentic Ceylon spices from the heart of Sri Lanka.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>WhatsApp: +94 74 325 5339</li>
+            <li>Email: cheyvanainfo@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CEYVANA PREMIUM CEYLON SPICES. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/94743255339?text=Hello%20Ceyvana%20Premium%20Ceylon%20Spices.%20I%20would%20like%20to%20inquire%20about%20your%20products." class="whatsapp-float" target="_blank">💬</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | CEYVANA PREMIUM CEYLON SPICES</title>
+  <meta name="description" content="Complete your order of premium Ceylon spices. Secure checkout with worldwide shipping.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">CEYVANA</div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="location.href='products.html'">🔍</button>
+        <button class="icon-btn" onclick="location.href='cart.html'">
+          🛒
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+      <button class="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Shop</a>
+      <a href="about.html" class="nav-link">Our Story</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="cart.html" class="nav-link">Cart</a>
+    </div>
+  </header>
+
+  <section style="padding-top: 120px; padding-bottom: 4rem;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Secure Checkout</span>
+        <h1 class="section-title">Complete Your Order</h1>
+        <p class="section-subtitle">Premium Ceylon spices delivered to your doorstep worldwide.</p>
+      </div>
+      
+      <div class="checkout-grid reveal">
+        <div>
+          <form id="checkoutForm">
+            <div class="checkout-section">
+              <h3><span class="step-number">1</span> Customer Information</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>First Name *</label>
+                  <input type="text" required placeholder="John">
+                </div>
+                <div class="form-group">
+                  <label>Last Name *</label>
+                  <input type="text" required placeholder="Doe">
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Email Address *</label>
+                <input type="email" required placeholder="john@example.com">
+              </div>
+              <div class="form-group">
+                <label>Phone Number *</label>
+                <input type="tel" required placeholder="+1 234 567 890">
+              </div>
+            </div>
+            
+            <div class="checkout-section">
+              <h3><span class="step-number">2</span> Shipping Address</h3>
+              <div class="form-group">
+                <label>Street Address *</label>
+                <input type="text" required placeholder="123 Main Street">
+              </div>
+              <div class="form-group">
+                <label>Apartment, Suite, etc. (Optional)</label>
+                <input type="text" placeholder="Apt 4B">
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>City *</label>
+                  <input type="text" required placeholder="New York">
+                </div>
+                <div class="form-group">
+                  <label>Postal Code *</label>
+                  <input type="text" required placeholder="10001">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Country *</label>
+                  <select required>
+                    <option value="">Select Country</option>
+                    <option value="US">United States</option>
+                    <option value="UK">United Kingdom</option>
+                    <option value="DE">Germany</option>
+                    <option value="FR">France</option>
+                    <option value="AE">UAE</option>
+                    <option value="AU">Australia</option>
+                    <option value="CA">Canada</option>
+                    <option value="JP">Japan</option>
+                    <option value="SG">Singapore</option>
+                    <option value="OTHER">Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>State/Province</label>
+                  <input type="text" placeholder="New York">
+                </div>
+              </div>
+            </div>
+            
+            <div class="checkout-section">
+              <h3><span class="step-number">3</span> Billing Address</h3>
+              <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem; color: var(--color-text-muted); cursor: pointer;">
+                <input type="checkbox" checked style="accent-color: var(--color-gold);">
+                Same as shipping address
+              </label>
+            </div>
+            
+            <div class="checkout-section">
+              <h3><span class="step-number">4</span> Payment Method</h3>
+              <div class="payment-methods">
+                <div class="payment-method selected">
+                  <input type="radio" name="payment" value="card" checked>
+                  <div>
+                    <div style="font-weight: 600; color: var(--color-ivory);">Credit / Debit Card</div>
+                    <div style="font-size: 0.85rem; color: var(--color-text-muted);">Visa, Mastercard, Amex</div>
+                  </div>
+                </div>
+                <div class="payment-method">
+                  <input type="radio" name="payment" value="paypal">
+                  <div>
+                    <div style="font-weight: 600; color: var(--color-ivory);">PayPal</div>
+                    <div style="font-size: 0.85rem; color: var(--color-text-muted);">Pay with your PayPal account</div>
+                  </div>
+                </div>
+                <div class="payment-method">
+                  <input type="radio" name="payment" value="bank">
+                  <div>
+                    <div style="font-weight: 600; color: var(--color-ivory);">Bank Transfer</div>
+                    <div style="font-size: 0.85rem; color: var(--color-text-muted);">Direct bank transfer for wholesale</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div id="cardFields" style="margin-top: 1.5rem;">
+                <div class="form-group">
+                  <label>Card Number</label>
+                  <input type="text" placeholder="1234 5678 9012 3456">
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label>Expiry Date</label>
+                    <input type="text" placeholder="MM/YY">
+                  </div>
+                  <div class="form-group">
+                    <label>CVC</label>
+                    <input type="text" placeholder="123">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label>Name on Card</label>
+                  <input type="text" placeholder="John Doe">
+                </div>
+              </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1.2rem; font-size: 1.1rem;">
+              Place Order
+            </button>
+            
+            <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--color-text-muted); text-align: center;">
+              🔒 Your payment information is encrypted and secure.
+            </p>
+          </form>
+        </div>
+        
+        <div>
+          <div class="cart-summary glass">
+            <h3 style="margin-bottom: 1.5rem; color: var(--color-gold);">Order Review</h3>
+            <div id="checkoutItems"></div>
+            <div class="summary-row" style="margin-top: 1.5rem; border-top: 1px solid var(--color-glass-border); padding-top: 1rem;">
+              <span>Subtotal</span>
+              <span id="checkoutSubtotal">$0.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span>
+              <span>Calculated</span>
+            </div>
+            <div class="summary-row">
+              <span>Tax</span>
+              <span>Calculated</span>
+            </div>
+            <div class="summary-row total">
+              <span>Total</span>
+              <span id="checkoutTotal">$0.00</span>
+            </div>
+          </div>
+          
+          <div class="glass" style="padding: 1.5rem; border-radius: 16px; margin-top: 1.5rem;">
+            <h4 style="color: var(--color-gold); margin-bottom: 1rem;">Need Help?</h4>
+            <p style="font-size: 0.9rem; margin-bottom: 0.5rem;">WhatsApp: +94 74 325 5339</p>
+            <p style="font-size: 0.9rem;">Email: cheyvanainfo@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">CEYVANA <span>PREMIUM</span></a>
+          <p>Authentic Ceylon spices from the heart of Sri Lanka.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>WhatsApp: +94 74 325 5339</li>
+            <li>Email: cheyvanainfo@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CEYVANA PREMIUM CEYLON SPICES. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/94743255339?text=Hello%20Ceyvana%20Premium%20Ceylon%20Spices.%20I%20would%20like%20to%20inquire%20about%20your%20products." class="whatsapp-float" target="_blank">💬</a>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Render checkout items
+    function renderCheckoutItems() {
+      const container = document.getElementById('checkoutItems');
+      const subtotalEl = document.getElementById('checkoutSubtotal');
+      const totalEl = document.getElementById('checkoutTotal');
+      if (!container) return;
+      
+      if (cart.items.length === 0) {
+        container.innerHTML = '<p style="color: var(--color-text-muted);">Your cart is empty</p>';
+        if (subtotalEl) subtotalEl.textContent = '$0.00';
+        if (totalEl) totalEl.textContent = '$0.00';
+        return;
+      }
+      
+      container.innerHTML = cart.items.map(item => {
+        const product = products.find(p => p.id === item.productId);
+        const price = variantPrices[item.productId][item.variant];
+        const total = (price * item.quantity).toFixed(2);
+        return `
+          <div class="order-review-item">
+            <div>
+              <div style="font-weight: 600; color: var(--color-ivory);">${product.name}</div>
+              <div style="font-size: 0.85rem; color: var(--color-text-muted);">${item.variant} × ${item.quantity}</div>
+            </div>
+            <div style="font-weight: 600; color: var(--color-gold);">$${total}</div>
+          </div>
+        `;
+      }).join('');
+      
+      const subtotal = cart.getTotal();
+      if (subtotalEl) subtotalEl.textContent = '$' + subtotal;
+      if (totalEl) totalEl.textContent = '$' + subtotal;
+    }
+    
+    document.addEventListener('DOMContentLoaded', renderCheckoutItems);
+  </script>
+</body>
+</html>
